@@ -7,6 +7,17 @@ public class Main {
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
 
+        // 3. - 2026 시사IT아카데미, 한형규 -----------------------
+        String weatherResult = switch (n) {
+            case 1 -> "SPRING";
+            case 2 -> "SUMMER";
+            case 3 -> "AUTUMN";
+            case 4 -> "WINTER";
+            default -> "UNKNOWN";
+        };
+        System.out.print(weatherResult);
+        System.out.println();
+
         // 2. -------------------------
         if(n==1) {
             System.out.println("SPRING");
