@@ -2,6 +2,6 @@ package chap3.p10;
 
 public class Child extends Parent {
     Child() {
-        System.out.println("Parent Class Constructor...");
+        System.out.println("Child Class Constructor...");
     }
 }
