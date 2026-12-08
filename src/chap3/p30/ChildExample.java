@@ -11,5 +11,10 @@ public class ChildExample {
         child.method1();
         child.method2();
         child.method3();
+
+        System.out.println("----------------");
+        parent = child;
+        parent.method1();
+        parent.method2();
     }
 }
