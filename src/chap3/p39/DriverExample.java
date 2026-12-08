@@ -7,6 +7,7 @@ public class DriverExample {
         Bus bus = new Bus();
         Taxi taxi = new Taxi();
 
+        driver.drive(4);
         driver.drive(bus);
         driver.drive(taxi);
     }
