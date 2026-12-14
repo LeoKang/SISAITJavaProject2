@@ -13,8 +13,8 @@ public class Main {
         System.out.println(result1);
         System.out.println();
 
-        String sql = "insert into member values({0}, {1}, {2})";
-        Object[] arguments = {"java", "홍길동", "010-123-4567"};
+        String sql = "insert into member values({0}, {1}, {2});";
+        Object[] arguments = {"'java'", "'홍길동'", "'010-123-4567'"};
         String result2 = MessageFormat.format(sql, arguments);
         System.out.println(result2);
     }
