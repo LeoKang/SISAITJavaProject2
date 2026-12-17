@@ -1,15 +1,5 @@
 package jungol.java.q561;
 
-// Scanner 선언
-
-// int[] ar = new int[10];
-
-
-// int max = 0, min = 10000
-// if()
-
-// print();
-
 import java.util.Scanner;
 
 public class Main {
